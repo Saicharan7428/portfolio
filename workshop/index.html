@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+       } 
+       .logo-parent{
+            width: 10%;
+       }
+       .navbar-links{
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+        font-style: bold;
+       }
+       .navbar-links a{
+            color: rgb(10, 2, 2);
+            text-decoration: none;
+            font-size: 1.3rem;
+       }
+       .lets-talk{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        width: 8%;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 25px;
+       }
+       .lets-talk:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid rgba(48, 158, 160, 0.668);
+       }
+       .web-developer-container{
+        font-style:bold;
+        background-color: #56957839;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:2% 5%;
+       }
+       .web-developer{
+        width:40%;
+       }
+       .web-developer h1{
+        font-size: 2.6rem;
+       }
+       .web-developer p{
+        text-align: justify;
+        color:black;
+        font-size:1.2rem;
+
+       }
+       .my-profile{
+        width: 30%;
+       }
+       .web-developer-links a{
+        background-color:rgba(6, 11, 11, 0.798);
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 25px; 
+        margin:0px 8px ;
+       }
+       .web-developer-links a:hover{
+        background-color: black;
+        color: white;
+       }
+       .myimg{
+        border-radius: 25%;
+       }
+       @keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.web-developer-container {
+  animation: fadeIn 1s ease-in-out;
+}
+
+.web-developer h1 {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.web-developer p {
+  animation: fadeIn 1.4s ease-in-out;
+}
+
+.web-developer-links a {
+  transition: all 0.3s ease;
+}
+
+.web-developer-links a:hover {
+  transform: scale(1.08);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.my-profile {
+  animation: float 5s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.my-profile:hover {
+  transform: scale(1.05);
+}
+
+.navbar-links a {
+  position: relative;
+}
+
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="" class="logo-parent">
+            <img src="./sai.webp"class="myimg" width="50px" height="50px" alt="">
+        </a>
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About Us</a>
+            <a href="">Services</a>
+            <a href="">Skill</a>
+            <a href="">Work</a>
+            <a href="">Pricing</a>
+            <a href="">Testimonial</a>
+        </div>
+        <a href="" class="lets-talk">Lets Talk</a>
+    </nav>
+
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>Hey! I am a web developer</h1>
+            <p>I'm a passionate web developer who loves turning creative ideas into functional, user-friendly websites. I specialize in building responsive, modern, and visually appealing web applications using the latest technologies. My goal is to design digital experiences that are fast, efficient, and impactful. Always learning, always building.</p>
+            
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">HIRE ME</a>
+            </div>
+        </div>
+        <img class="my-profile" src="./charan.jpg" alt="">
+    </div>
+
+</body>
+
+</html>
+
